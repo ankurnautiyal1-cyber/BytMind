@@ -1,0 +1,69 @@
+/* Axo Pop support, privacy and terms pages.
+   Self-hosted font and no scripts: these pages make no third-party requests. */
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("fonts/Fredoka.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  --bg: #f6f1e7;
+  --ink: #14243f;
+  --soft: #55616f;
+  --line: #e1d9c8;
+  --accent: #0b5f8c;
+  --card: #fffdf8;
+  --display: "Fredoka", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 300 17px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main { max-width: 720px; margin: 0 auto; padding: 40px 22px 56px; }
+
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 40px; height: 40px; border-radius: 9px; }
+header a { color: var(--ink); font-family: var(--display); font-weight: 600; font-size: 20px; text-decoration: none; }
+
+h1 { font-family: var(--display); font-size: 36px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-family: var(--display); font-size: 22px; font-weight: 500; margin: 36px 0 8px; }
+
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 22px; }
+li { margin-bottom: 4px; }
+strong { font-weight: 600; }
+
+.muted { color: var(--soft); font-size: 15px; margin-bottom: 28px; }
+
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 20px 0 4px;
+}
+
+nav {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+}
+nav a { display: inline-block; margin-right: 16px; white-space: nowrap; }
+
+@media (max-width: 480px) {
+  main { padding-top: 28px; }
+  h1 { font-size: 30px; }
+}
